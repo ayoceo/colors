@@ -1,0 +1,92 @@
+* {
+    margin: o;
+    padding: o;
+    box-sizing: border-box;
+}
+
+
+.big-box {
+    width: 100%;
+    height: 90vh;
+    /* background-color: aqua; */
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+        /* justify-content:flex-end;
+align-items: flex-start; */
+
+
+}
+
+.box {
+    width:8rem;
+    height: 8rem;
+    margin: 10px;
+    /* border: solid rgb(250, 247, 251) */
+    border-radius: 20px;
+    border: solid whitesmoke;
+    box-shadow: 0 0 40px rgb(225, 14, 14);
+}
+
+.box1 {
+    background-color: blue;
+}
+
+.box2 {
+    background-color: blueviolet;
+}
+
+.box3 {
+    background-color: brown;
+}
+
+.box4 {
+    background-color: black;
+}
+
+.box5 {
+    background-color: burlywood;
+}
+
+.container {
+    width: 1200px;
+    height: 218px;
+    /* background-color: blueviolet; */
+    margin: 30px;
+    display: flex;
+    gap: 30px;
+    
+
+}
+
+.con {
+    box-shadow: 0 0 40px rgb(248, 245, 245);
+}
+
+.con1 {
+    background-color: rgba(19, 231, 118, 0.893);
+}
+
+.con2 {
+    background-color: brown;
+}
+
+.con3 {
+    background-color: black;
+
+}
+
+.con4 {
+    background-color: cornflowerblue;
+
+}
+
+.con5 {
+    background-color: blue;
+}
+
+.body {
+    background-color: rgb(153, 153, 93);
+}
